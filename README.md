@@ -1,0 +1,1 @@
+# ai-diffusion-vs-ai-wages
