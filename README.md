@@ -12,10 +12,10 @@ This project was completed as part of the SUSS ANL501 Data Visualisation and Sto
 ## What the code does
 
 1. Reads the CSVs, normalizes economy names, and parses diffusion percentages on a 0–100 scale.
-2. Checks input parsing, unique IDs and economy keys, and diffusion bounds. Flags salary-range and experience-band discrepancies.
-3. Excludes 82 records labeled `Global` from the economy join. Checks that each named economy matches one diffusion record and that the join preserves the expected row count. The supplied files yield 1,418 matched records across 13 economies.
-4. Aggregates salaries and recorded premiums by economy, and summarizes the 71 Singapore records by company and role group.
-5. Exports the audit, summary tables, and six PNG charts with ggplot2.
+2. Checks for missing values and duplicate IDs or economies.
+3. Joins the datasets by economy, excluding records labelled Global from the economy comparisons.
+4. Compares salaries and premiums across 13 economies, and looks at Singapore by experience, company size and role type.
+5. Exports six ggplot2 charts to outputs/.
 
 ## Note
 - All salary figures are in nominal USD.
