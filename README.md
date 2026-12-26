@@ -4,30 +4,10 @@ This project explores the relationship between AI adoption across different econ
 
 Using R, I analysed AI adoption data and job-market records to compare salary trends across economies and take a closer look at Singapore's AI job market.
 
-This project was completed as part of the SUSS ANL501 Data Visualisation and Storytelling course.
-
-## How to run the analysis
-
-1. Install current versions of the R packages once. The script uses the join relationship checks introduced in dplyr 1.1.1.
-
-```r
-install.packages(c("tidyverse", "ggrepel"))
-```
-2. Prepare the data 
-Create a folder called data/ in the project directory and place the following CSV files inside:
-
 - AI_Diffusion_Q12026_Update.csv – AI adoption data across 147 economies.
 - ai_jobs_market_2025_2026.csv – 1,500 AI job-market records.
 
-3. Run the analysis
-
-Open the project folder in the terminal and run:
-
-```bash
-Rscript analysis.R
-```
-
-The script creates `outputs/` automatically.
+This project was completed as part of the SUSS ANL501 Data Visualisation and Storytelling course.
 
 ## What the code does
 
@@ -36,7 +16,6 @@ The script creates `outputs/` automatically.
 3. Excludes 82 records labeled `Global` from the economy join. Checks that each named economy matches one diffusion record and that the join preserves the expected row count. The supplied files yield 1,418 matched records across 13 economies.
 4. Aggregates salaries and recorded premiums by economy, and summarizes the 71 Singapore records by company and role group.
 5. Exports the audit, summary tables, and six PNG charts with ggplot2.
-
 
 ## Note
 - All salary figures are in nominal USD.
